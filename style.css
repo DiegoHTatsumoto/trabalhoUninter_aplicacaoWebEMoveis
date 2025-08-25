@@ -1,0 +1,170 @@
+/*tudo*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+
+/*corpo do arquivo html*/
+
+body {
+    background-color: #8fdbd138;
+    color: #333;
+    line-height: 1.5;
+}
+
+.container {
+    width: 1024px;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/*parte de cima, mostrando a logo com a parte de navegação(links)*/
+
+header {
+    background: linear-gradient(90deg ,#348cdd, #4b21ad);
+    padding: 20px 0;
+    text-align: center;
+    position: sticky;
+    z-index: 1;
+    top: 0;
+    left: 0;
+}
+
+#logo h1 {
+    font-family: "DM Serif Text", serif;
+    font-size: 48px;
+    color: #fff;
+}
+
+#menu ul {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 15px;
+    list-style: none;
+}
+
+#menu ul li a {
+    font-size: 18px;
+    color: #fff;
+    text-decoration: none;
+}
+
+#menu ul li a:hover {
+    color: #970f2d;
+}
+
+/*estilizando as duas section*/
+
+.sm .re, .for .re {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.sm img, .for img {
+    width: 45%;
+    border-radius: 10px;
+}
+
+.intro {
+    flex: 1;
+}
+
+section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+section h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #343ec5ee;
+}
+
+section p {
+    font-size: 18px;
+}
+
+/*mostrando os projetos*/
+
+.pr {
+    list-style: none;
+    text-decoration: none;
+}
+
+.pr h2 {
+    background-color: #343ec5ee;
+    color: #fff;
+}
+
+.pr img {
+    width: 100%;
+}
+
+.pr button {
+    width: 50%;
+    padding: 15px;
+    margin: 15px;
+    border: none;
+    background: #3941ac;
+    color: #fff;
+    font-size: 18px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button a {
+    list-style: none;
+    text-decoration: none;
+    color: #fff;
+    margin: 20px;
+}
+
+/*parte do contato*/
+
+.con form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 740px;
+    margin: 0 auto;
+}
+
+.con input, .con textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid black;
+    border-radius: 5px;
+    resize: none;
+}
+
+.con button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background-color: #3941ac;
+    color: #fff;
+    font-size: 18px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.con button:hover, .pr button:hover {
+    background-color: #242b8a;
+}
+
+/*parte de baixo, mostrando os direitos reservados*/
+
+footer {
+    background: linear-gradient(90deg ,#348cdd, #4b21ad);
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
